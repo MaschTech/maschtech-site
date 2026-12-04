@@ -8,10 +8,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: `${SITE_CONFIG.name} — Sistemas Sob Medida & Sites Ultrarrápidos`,
   description: SITE_CONFIG.description,
-  icons: {
-    icon: "/masch-tech-logo.jpg",
-    apple: "/masch-tech-logo.jpg",
-  },
   openGraph: {
     title: `${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`,
     description: SITE_CONFIG.description,
