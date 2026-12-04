@@ -8,6 +8,8 @@
 
 Site institucional oficial da **Masch Tech** — experiência interativa construída com estética minimalista de alto contraste, animações com física de mola e foco em performance.
 
+[![Acessar Site](https://img.shields.io/badge/No_Ar-maschtech--site.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=000000)](https://maschtech-site.vercel.app/)
+
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161618?style=flat-square&logo=typescript&logoColor=10B981)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-161618?style=flat-square&logo=tailwindcss&logoColor=10B981)
@@ -31,19 +33,10 @@ Site institucional oficial da **Masch Tech** — experiência interativa constru
 | **Barbearia Guimarães** | Sistema interno de agendamento e gestão | Uso exclusivo do barbeiro (prévia em tela cheia) |
 | **60+ Mobi** | Plataforma institucional acessível | [60maismobi.com.br](https://www.60maismobi.com.br/) |
 
-### Rodando localmente
-
-```bash
-npm install
-npm run dev
-```
-
-Abra [http://localhost:3000](http://localhost:3000) no navegador.
-
 ---
 
 <div align="center">
 
-[WhatsApp](https://wa.me/5511974466886) · [Instagram @maschtech](https://instagram.com/maschtech) · [joaopedro.maschion@gmail.com](mailto:joaopedro.maschion@gmail.com)
+[Site Oficial](https://maschtech-site.vercel.app/) · [WhatsApp](https://wa.me/5511974466886) · [Instagram @maschtech](https://instagram.com/maschtech) · [joaopedro.maschion@gmail.com](mailto:joaopedro.maschion@gmail.com)
 
 </div>
