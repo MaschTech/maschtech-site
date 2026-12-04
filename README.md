@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+<img src="./public/masch-tech-logo.jpg" alt="Masch Tech" width="96" height="96" style="border-radius: 50%;" />
 
-First, run the development server:
+# Masch Tech
+
+**Sistemas sob medida. Entregues no prazo. Acompanhados de perto.**
+
+Site institucional oficial da **Masch Tech** — experiência interativa construída com estética minimalista de alto contraste, animações com física de mola e foco em performance.
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161618?style=flat-square&logo=typescript&logoColor=10B981)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-161618?style=flat-square&logo=tailwindcss&logoColor=10B981)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-161618?style=flat-square&logo=framer&logoColor=10B981)
+
+</div>
+
+---
+
+### Destaques
+
+- **Dynamic Navigation Pill** — barra flutuante estilo Ilha Dinâmica com tracking de seção e expansão tátil no mobile.
+- **Hero Scroll-Linked** — revelação tipográfica mascarada e palco central interativo conectado ao scroll (`useScroll` + `useTransform`).
+- **Bento Grid Vivo (`#F5F5F7`)** — linha do tempo interativa, simulação de pós-venda no WhatsApp, mini-agendamento clicável e telemetria de performance.
+- **Vitrine de Projetos** — showcase com scroll sincronizado, capturas reais e visualização ampliada em tela cheia.
+
+### Projetos apresentados
+
+| Projeto | Tipo | Acesso |
+| :--- | :--- | :--- |
+| **Barbearia Guimarães** | Sistema interno de agendamento e gestão | Uso exclusivo do barbeiro (prévia em tela cheia) |
+| **60+ Mobi** | Plataforma institucional acessível | [60maismobi.com.br](https://www.60maismobi.com.br/) |
+
+### Rodando localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+<div align="center">
 
-## Learn More
+[WhatsApp](https://wa.me/5511974466886) · [Instagram @maschtech](https://instagram.com/maschtech) · [joaopedro.maschion@gmail.com](mailto:joaopedro.maschion@gmail.com)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</div>
